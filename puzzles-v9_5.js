@@ -286,7 +286,7 @@ const PUZZLES = [
     // ── WEEK 32 (Dec 7) ──────────────────────────────
     { clue: "Toboggan", sentence: 'bG9uZyB3b29kZW4gc2xlZCB0aGF0IGNhcnJpZXMgYSBmZXcgcmlkZXJzIGRvd24gYSDwn4+U77iP', type: 'regular', par: 2 }, // Mon Dec 7
     { clue: "Wreath", sentence: 'cmluZyBvZiBldmVyZ3JlZW4gYnJhbmNoZXMgaHVuZyBvbiBhIGZyb250IPCfmqogaW4gZGVjZW1iZXI=', type: 'regular', par: 2 }, // Tue Dec 8
-    { clue: "Latke", sentence: 'Y3Jpc3B5IGZyaWVkIHBvdGF0byBwYW5jYWtlIHNlcnZlZCB3aXRoIGFwcGxlc2F1Y2Ugb3Igc291ciBjcmVhbQ==', type: 'regular', par: 3 }, // Wed Dec 9
+{ clue: "Latke", sentence: 'Y3Jpc3B5IGZyaWVkIHBvdGF0byBwYW5jYWtlIHNlcnZlZCB3aXRoIGFwcGxlIHNhdWNlIG9yIHNvdXIgY3JlYW0=', type: 'regular', par: 3}, // Wed Dec 9
     { clue: "Snowflake", sentence: 'dGlueSA277iP4oOjIHNpZGVkIGljZSBjcnlzdGFsIHdoZXJlIG5vIHR3byBhcmUgZXhhY3RseSBhbGlrZQ==', type: 'regular', par: 2 }, // Thu Dec 10
     { clue: "Board Game!", sentence: 'bW9ub3BvbHkgc2NyYWJibGUgY2x1ZSByaXNrIHNvcnJ5IGNhbmR5bGFuZCB0cm91YmxlIGJhdHRsZXNoaXA=', type: 'playful', par: 2 }, // Fri Dec 11
     { clue: "Secret Santa?", sentence: 'b2ZmaWNlIGdpZnQgZXhjaGFuZ2Ugd2hlcmUgeW91IGdldCBhIPCfla/vuI8gZnJvbSBzb21lb25lIHlvdSBiYXJlbHkga25vdw==', type: 'playful', par: 2 }, // Sat Dec 12
